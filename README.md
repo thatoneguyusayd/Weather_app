@@ -49,3 +49,8 @@ A simple Java weather application that consumes a public weather API and maps th
    ```bash
    git clone https://github.com/thatoneguyusayd/Weather_app.git
    cd Weather_app
+
+
+
+https://github.com/user-attachments/assets/90840caf-3d89-4712-954b-c187eda61539
+
